@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Luxline">
+<rect width="64" height="64" rx="13" fill="#23453c"/>
+<path d="M32 9l13 25H19L32 9z" fill="#f0f5f0" opacity="0.30"/>
+<rect x="17" y="36" width="30" height="18" rx="3" fill="#f0f5f0"/>
+<path d="M22 43h20M22 48h13" stroke="#23453c" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="45" cy="20" r="6.5" fill="#8b3f2a"/>
+</svg>
